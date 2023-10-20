@@ -75,7 +75,7 @@ use linking instead of repeating the same thing
 
 ## 11. Tables 
 ***
-
+use a table for organizing 
 halls | date 
 -|-
 name of the hall | 2/4/2024
