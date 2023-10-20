@@ -4,10 +4,10 @@ intro
 ***
 
 
-## 1. Use  Video
+## 1. header and title 
 ***
 
- video's are used to make steps or details easy for visual people 
+ Use a **Bold** "h3" in headers and titles 
 
 ***
 
@@ -103,4 +103,9 @@ or
 ---> choose this 
 ***
 
+## 13. Use  Video
+***
 
+ video's are used to make steps or details easy for visual people 
+
+***
