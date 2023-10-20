@@ -26,8 +26,6 @@ please enter 8 numbers | Don't enter less than 8 numbers
 ***
 <img src="https://github.com/FarahAlhazmi/Booking-style-quide/assets/143884744/b43f3e3e-3fae-4f31-9fcc-e31a1cf831f6" width="250"> 
 
-
-
 * ( -> ) for going to the next page 
 * (Table of content) to view the page of Table of content
 * ( <- ) for going to the previous page 
@@ -39,16 +37,19 @@ please enter 8 numbers | Don't enter less than 8 numbers
 To learn more ,`->` Click hear `<-` page
 ***
 
-## 6. Orderd List For Steps (Bold Number)
+## 6. Orderd List 
 ***
+
+Use orderd list for Steps with Bold Number:
 
 **1.** First step
 
 **2.** Second step
 ***
 
-## 7. Unorderd List (order not important)
+## 7. Unorderd List 
 ***
+Use unorders list when the order not important
 
 * item 1
 * item 2 
@@ -58,27 +59,29 @@ To learn more ,`->` Click hear `<-` page
 ## 8. Important Words 
 ***
 
-it should be bold 
+Important words should be **Bold**
 Do|Dont
 -|-
-use the **mike** to talk | use the mike to talk
+Use the **mike** to talk | Use the mike to talk
 ***
 
 ## 9. No Repetition
 ***
 
-use linking instead of repeating the same thing 
+Use linking instead of repeating the same thing in text or any viusal
 ***
 
 ## 10. Important Notes
 ***
+
+For important notes make it like this:
 
 > this note is an important note
 ***
 
 ## 11. Tables 
 ***
-use a table for organizing 
+Use a table for organizing 
 halls | date 
 -|-
 name of the hall | 2/4/2024
@@ -86,7 +89,7 @@ name of the hall | 2/4/2024
 
 ## 12. Use Arrow 
 ***
-use the arrow to choose between more than one option 
+Use the arrow to choose between more than one option 
 
 ---> choose this 
 
