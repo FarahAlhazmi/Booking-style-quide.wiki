@@ -15,6 +15,7 @@ intro
 ***
 
 * The colors of the viusal is yellow, grey, black and white
+* The color of arrows and numbers in the images is red
 * Every viusal has a discription in a _italic_ way
 ***
 
