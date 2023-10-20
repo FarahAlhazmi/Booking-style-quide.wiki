@@ -38,6 +38,7 @@ please enter 8 numbers | Don't enter less than 8 numbers
 
 ## 5. Clickable Links
 ***
+You should make links clear and visible like this:
 
 To learn more ,`->` Click hear `<-` page
 ***
