@@ -11,8 +11,8 @@
 ## 2. Viusal Featers 
 * The image and video width should be 400 
 * The icons is smaller then the image and video
-* The colors of the Viusal is yellow, grey, black and white
-
+* The colors of the viusal is yellow, grey, black and white
+* Every viusal has a discription 
 ***
 ## 3. Always use affirmative
 Do|Dont
