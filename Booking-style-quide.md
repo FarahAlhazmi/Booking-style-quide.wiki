@@ -24,6 +24,9 @@ please enter 8 numbers | Don't enter less than 8 numbers
 
 ## 4. Page Navigatoin 
 ***
+<img src="https://github.com/FarahAlhazmi/Booking-style-quide/assets/143884744/b43f3e3e-3fae-4f31-9fcc-e31a1cf831f6" width="250"> 
+
+
 
 * ( -> ) for going to the next page 
 * (Table of content) to view the page of Table of content
