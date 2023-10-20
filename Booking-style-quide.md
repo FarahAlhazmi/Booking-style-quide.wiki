@@ -3,7 +3,7 @@
 ## 1. Use  Video
 ***
 
-* video's are used to make steps or details easy for visual people 
+ video's are used to make steps or details easy for visual people 
 
 ***
 
