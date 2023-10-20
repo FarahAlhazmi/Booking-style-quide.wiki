@@ -9,6 +9,9 @@
 
 ***
 ## 2. Viusal Featers 
+* The image and video width should be 400
+* video's are used to make 
+* icon width should be less than 400
 * The colors of the viusal is yellow, grey, black and white
 * Every viusal has a discription in a _italic_ way
 ***
@@ -42,7 +45,14 @@ To learn more ,`->` Click hear `<-` page
 * item 2 
 
 ## 8. Important words 
+***
+
 it should be bold 
 Do|Dont
 -|-
-use  the **mike** to talk | use the mike to talk
+use the **mike** to talk | use the mike to talk
+
+## 9. No repetition
+***
+
+use linking instead of repiting the same thing 
