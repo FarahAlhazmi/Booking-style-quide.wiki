@@ -40,7 +40,7 @@ please enter 8 numbers | Don't enter less than 8 numbers
 ***
 You should make links clear and visible like this:
 
-To learn more ,`->` Click hear `<-` page
+To learn more ,`->` [Click hear]() `<-` page
 ***
 
 ## 6. Orderd List 
