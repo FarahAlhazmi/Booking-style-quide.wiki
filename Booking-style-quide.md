@@ -55,4 +55,4 @@ use the **mike** to talk | use the mike to talk
 ## 9. No repetition
 ***
 
-use linking instead of repiting the same thing 
+use linking instead of repeating the same thing 
