@@ -83,3 +83,16 @@ halls | date
 -|-
 name of the hall | 2/4/2024
 ***
+
+## 12. Use Arrow 
+***
+use the arrow to choose between more than one option 
+
+---> choose this 
+
+or 
+
+---> choose this 
+***
+
+
