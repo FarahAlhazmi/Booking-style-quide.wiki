@@ -110,3 +110,13 @@ or
  video's are used to make steps or details easy for visual people 
 
 ***
+
+## 14. Use Short and Simple Sentences
+***
+
+ Use easy and simple sentences to make the user understand quickly
+Do | Dont
+-|-
+click on the botton | click on the yellow botton, to see the page that includes the content
+
+***
