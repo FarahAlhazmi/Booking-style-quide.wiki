@@ -1,17 +1,12 @@
 # Booking style quide
 ***
 
-
+## 1. Use  Video
 ***
-1. 
+* video's are used to make steps or details easy for visual people 
 
-
-
-***
 ## 2. Viusal Featers 
-* The image and video width should be 400
-* video's are used to make 
-* icon width should be less than 400
+***
 * The colors of the viusal is yellow, grey, black and white
 * Every viusal has a discription in a _italic_ way
 ***
@@ -20,7 +15,7 @@ Do|Dont
 -|-
 please enter 8 numbers | Don't enter less than 8 numbers
 
-## 4. Page navigatoin 
+## 4. Page Navigatoin 
 ***
 
 * ( -> ) for going to the next page 
@@ -32,19 +27,19 @@ please enter 8 numbers | Don't enter less than 8 numbers
 
 To learn more ,`->` Click hear `<-` page
 
-## 6. Orderd list for steps (Bold Number)
+## 6. Orderd List For Steps (Bold Number)
 ***
 
 **1.** First step
 
 **2.** Second step
 
-## 7. Unorderd list (order not important)
+## 7. Unorderd List (order not important)
 ***
 * item 1
 * item 2 
 
-## 8. Important words 
+## 8. Important Words 
 ***
 
 it should be bold 
@@ -52,7 +47,17 @@ Do|Dont
 -|-
 use the **mike** to talk | use the mike to talk
 
-## 9. No repetition
+## 9. No Repetition
 ***
 
 use linking instead of repeating the same thing 
+
+## 10. Important Notes
+***
+> this note is an important note
+
+## 11. Tables 
+***
+halls | date 
+-|-
+name of the hall | 2/4/2024
