@@ -4,7 +4,7 @@ intro
 ***
 
 
-## 1. header and title 
+## 1. Headers and Titles 
 ***
 
  Use a **Bold** "h3" in headers and titles 
@@ -19,7 +19,7 @@ intro
 * Every viusal has a discription in a _italic_ way
 ***
 
-## 3. Always use affirmative
+## 3. Always use Affirmative
 ***
 
 Do|Dont
