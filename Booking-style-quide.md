@@ -42,6 +42,7 @@ To learn more ,`->` Click hear `<-` page
 * item 2 
 
 ## 8. Important words 
+it should be bold 
 Do|Dont
 -|-
 use  the **mike** to talk | use the mike to talk
