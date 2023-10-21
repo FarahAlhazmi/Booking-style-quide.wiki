@@ -15,6 +15,8 @@ This style guide assists technical writers in writing and organizing documents b
 
 * Use bold grey line after every title
 
+* Use two bold grey lines before and after the contact info (email) that comes at the bottom of every page
+
 ### 2. Viusal Features 
 
 * Every viusal has a discription in an _italic_ way
