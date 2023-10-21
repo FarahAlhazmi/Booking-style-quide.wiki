@@ -13,6 +13,7 @@ This style guide assists technical writers in writing and organizing documents b
 
 * Paragraph's length must not exceed two lines
 
+* Use bold grey line after every title
 
 ### 2. Viusal Features 
 
