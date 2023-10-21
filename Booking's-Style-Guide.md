@@ -129,6 +129,6 @@ Do | Dont
 
 ### 13. Use  Videos and Images 
 
-Use videos and images to facilitate the understanding for visul users 
+Use videos and images to facilitate the understanding for viusal users 
 
 
