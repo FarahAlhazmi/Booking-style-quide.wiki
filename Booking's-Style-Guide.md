@@ -9,7 +9,7 @@ This style guide assists technical writers in writing and organizing documents b
 
 ### 1. Text Structure 
 
-* Use the blue color and the "h3(###)" size for sub-titles 
+* Use the blue color and the "h3(###)" size for titles 
 
 * Paragraph's length must not exceed two lines
 
